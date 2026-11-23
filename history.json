@@ -57,8 +57,9 @@
    "url": "https://youtube.com/shorts/9nkzL9J5h7w",
    "status": "not_found",
    "views_2026-11-17": null,
-   "note": "Niet te vinden in Studio op 17-11 (Shorts-lijst 11 items; video-ID geeft \"Er is iets misgegaan\") – mogelijk verwijderd of nooit gepubliceerd. 20-11: nog steeds niet in Studio (12 Shorts).",
-   "views_2026-11-20": null
+   "note": "Niet te vinden in Studio op 17-11 (Shorts-lijst 11 items; video-ID geeft \"Er is iets misgegaan\") – mogelijk verwijderd of nooit gepubliceerd. 20-11: nog steeds niet in Studio (12 Shorts). 23-11: nog steeds niet in Studio (14 Shorts).",
+   "views_2026-11-20": null,
+   "views_2026-11-23": null
   },
   {
    "date": "2026-11-16",
@@ -71,7 +72,8 @@
    "views_2026-11-17": 1542,
    "avg_pct_viewed_first_18h": 0.56,
    "likes_first_18h": 15,
-   "views_2026-11-20": 1746
+   "views_2026-11-20": 1746,
+   "views_2026-11-23": 1754
   },
   {
    "date": "2026-11-17",
@@ -83,14 +85,37 @@
    "status": "public",
    "views_2026-11-20": 1503,
    "avg_pct_viewed_first_3d": 0.69,
-   "likes_first_3d": 30
+   "likes_first_3d": 30,
+   "views_2026-11-23": 1528
+  },
+  {
+   "date": "2026-11-20",
+   "slug": "2026-11-20-rudy-gobert",
+   "topic": "Rudy Gobert – pick 27 tot 4× DPOY, 'Zero Respect'",
+   "title": "Rudy Gobert: 4 DPOYs, Zero Respect #nba #sports #underdog #basketball #rudygobert #minnesota",
+   "url": "https://youtube.com/shorts/ri5hlx1f0O8",
+   "made_by": "owner?",
+   "status": "public",
+   "views_2026-11-23": 1620,
+   "note": "Niet eerder in history.json gelogd; toegevoegd door 3-daagse taak 23-11."
+  },
+  {
+   "date": "2026-11-23",
+   "slug": "2026-11-23-mikal-bridges",
+   "topic": "Mikal Bridges – gebankt, dan buzzer-beater 97-96 vs Portland (21-11)",
+   "title": "Mikal Bridges Was Benched… Then Hit This Buzzer-Beater #nba #basketball #sports #shorts",
+   "url": "https://youtube.com/shorts/TVprjFecXDI",
+   "made_by": "owner?",
+   "status": "public",
+   "views_2026-11-23": 2,
+   "note": "Gepubliceerd op 23-11 kort voor de snapshot (eerste 50 min: 3 weergaven); niet eerder in history.json gelogd."
   }
  ],
  "learnings": [
-  "Elke Short met topnaam + emoji-hook landt op ~1,5–1,7K (Trae 1,7K, Edwards 1,5K, Haliburton 1,7K); de doorbraken (Wemby 5,4K, Curry 4,9K) hadden een bijnaam/kleinering IN de titel ('UNTOUCHABLE', 'Baby-Faced Assassin'). Zet altijd een bijnaam of 'ze lachten hem uit'-frame vooraan in titel én zin 1.",
-  "Underdog-origin werkt voor retentie: Edwards 'Football Kid to #1 Pick' haalde 69% gem. bekeken (hoogste gemeten) en 30 likes in 3 dagen. Opbouw: tegenslag in zin 1 → snelle cijferreeks → recent piekmoment → vraag.",
-  "Na 3 dagen zakt elke Short naar ~0 (48 u-weergaven nu 119, 99% nieuwe kijkers): het kanaal groeit alleen met DAGELIJKSE uploads. 3 dagen zonder upload (18–20-11) = vrijwel nul nieuwe views; liever een simpele grafische Short dan geen Short.",
-  "Sengun 43 (69 views) blijft de waarschuwing: droge stat-titel zonder emoji en een minder bekende ster flopt. Wacht altijd op de YouTube-controle (~5 min) voor publiceren."
+  "Titels met kleinering + bekende naam halen betrouwbaar ~1,5–1,8K (Gobert 'Zero Respect' 1,6K in 3 dagen, Trae 1,75K, Haliburton 1,74K); alleen de bijnaam-titels braken door (Wemby 'UNTOUCHABLE' 5,4K, Curry 'Baby-Faced Assassin' 4,9K). Gebruik een echte BIJNAAM of spot-citaat als titelopening, niet alleen een cijfer of een 'X: van A tot B'-zin.",
+  "Europese speler werkt wél als de hook over NBA-respect gaat (Gobert 1,6K) en niet over herkomst/stat (Sengun 43 = 69, Parker/Giannis ~1,3K). Europees onderwerp altijd framen als 'de NBA lachte hem uit'.",
+  "Kanaal groeit alleen op uploaddagen: 48 u-weergaven 143, 99% nieuwe kijkers, en 21–22-11 zonder upload. Abonnees bleven 17 ondanks 25K weergaven/28d → eindig elk script met een serie-CTA ('Follow – elke dag één underdog-verhaal') en upload ELKE dag, desnoods grafisch.",
+  "Sengun 43 (69 views) blijft de waarschuwing: droge stat-titel zonder emoji flopt. Lange hashtag-rij in de titel (Gobert, Bridges) lijkt geen extra bereik te geven; houd titel ≤60 tekens + 1 emoji + #shorts. Wacht altijd op de YouTube-controle voor publiceren."
  ],
  "snapshots": [
   {
@@ -143,6 +168,37 @@
     "Giannis (30-10)": 1291,
     "Jokic Taco Bell (28-10)": 1344,
     "Hezonja (26-10)": 1542,
+    "Tony Parker (25-10)": 1274
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "subs": 17,
+   "subs_28d": "+16 (overzicht) / +18 (Shorts-tab)",
+   "views_28d": 25100,
+   "stayed_to_watch": 0.648,
+   "shorts_feed_share": 0.921,
+   "search_share": 0.063,
+   "watch_hours_28d": 150.6,
+   "views_48h": 143,
+   "new_viewers_share": 0.99,
+   "monthly_audience": 14000,
+   "likes_28d": 376,
+   "note": "Geen upload op 21 en 22-11. Gobert (20-11) en Bridges (23-11) staan live maar zaten niet in history.json. Abonnees 17, gelijk aan 20-11.",
+   "shorts": {
+    "Mikal Bridges buzzer-beater (23-11)": 2,
+    "Rudy Gobert Zero Respect (20-11)": 1620,
+    "Anthony Edwards football kid (17-11)": 1528,
+    "Trae Young 511-game streak (16-11)": 1754,
+    "Sengun 43 vs Jazz (15-11)": 69,
+    "Luka MVP? (12-11)": 1578,
+    "OVERRATED Haliburton (9-11)": 1739,
+    "Baby-Faced Assassin Curry (5-11)": 4913,
+    "Hillbilly Kobe Reaves (3-11)": 1904,
+    "Wemby UNTOUCHABLE (1-11)": 5355,
+    "Giannis (30-10)": 1291,
+    "Jokic Taco Bell (28-10)": 1345,
+    "Hezonja (26-10)": 1543,
     "Tony Parker (25-10)": 1274
    }
   }
