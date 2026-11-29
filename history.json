@@ -57,10 +57,11 @@
    "url": "https://youtube.com/shorts/9nkzL9J5h7w",
    "status": "not_found",
    "views_2026-11-17": null,
-   "note": "Niet te vinden in Studio op 17-11 (Shorts-lijst 11 items; video-ID geeft \"Er is iets misgegaan\") – mogelijk verwijderd of nooit gepubliceerd. 20-11: nog steeds niet in Studio (12 Shorts). 23-11: nog steeds niet in Studio (14 Shorts). 26-11: nog steeds niet in Studio (14 Shorts).",
+   "note": "Niet te vinden in Studio op 17-11 (Shorts-lijst 11 items; video-ID geeft \"Er is iets misgegaan\") – mogelijk verwijderd of nooit gepubliceerd. 20-11: nog steeds niet in Studio (12 Shorts). 23-11: nog steeds niet in Studio (14 Shorts). 26-11: nog steeds niet in Studio (14 Shorts). 29-11: nog steeds niet in Studio (15 Shorts).",
    "views_2026-11-20": null,
    "views_2026-11-23": null,
-   "views_2026-11-26": null
+   "views_2026-11-26": null,
+   "views_2026-11-29": null
   },
   {
    "date": "2026-11-16",
@@ -75,7 +76,8 @@
    "likes_first_18h": 15,
    "views_2026-11-20": 1746,
    "views_2026-11-23": 1754,
-   "views_2026-11-26": 1755
+   "views_2026-11-26": 1755,
+   "views_2026-11-29": 1755
   },
   {
    "date": "2026-11-17",
@@ -89,7 +91,8 @@
    "avg_pct_viewed_first_3d": 0.69,
    "likes_first_3d": 30,
    "views_2026-11-23": 1528,
-   "views_2026-11-26": 1530
+   "views_2026-11-26": 1530,
+   "views_2026-11-29": 1531
   },
   {
    "date": "2026-11-20",
@@ -101,7 +104,8 @@
    "status": "public",
    "views_2026-11-23": 1620,
    "note": "Niet eerder in history.json gelogd; toegevoegd door 3-daagse taak 23-11.",
-   "views_2026-11-26": 1692
+   "views_2026-11-26": 1692,
+   "views_2026-11-29": 1693
   },
   {
    "date": "2026-11-23",
@@ -115,14 +119,28 @@
    "note": "Gepubliceerd op 23-11 kort voor de snapshot (eerste 50 min: 3 weergaven); niet eerder in history.json gelogd.",
    "views_2026-11-26": 1056,
    "avg_pct_viewed_first_3d": 0.69,
-   "likes_first_3d": 13
+   "likes_first_3d": 13,
+   "views_2026-11-29": 1057
+  },
+  {
+   "date": "2026-11-27",
+   "slug": "2026-11-27-kevin-durant",
+   "topic": "Kevin Durant 32 pts op 38-jarige leeftijd, Rockets-Clippers 116-104 (23-11)",
+   "title": "They Said Kevin Durant Was Washed at 38… Then This Happened #nba #sports #basketball",
+   "url": "https://youtube.com/shorts/lWt4FoYMngI",
+   "made_by": "owner?",
+   "status": "public",
+   "views_2026-11-29": 1223,
+   "avg_pct_viewed_first_2d": 0.52,
+   "likes_first_2d": 13,
+   "note": "Niet eerder in history.json gelogd; toegevoegd door 3-daagse taak 29-11. Nieuwsmoment was al 4 dagen oud bij upload."
   }
  ],
  "learnings": [
   "Bijnaam/spot-titels blijven de enige uitschieters (Wemby 'UNTOUCHABLE' 5,4K, Curry 'Baby-Faced Assassin' 4,9K); alle andere Shorts plafonneren op 1,0–1,9K. Open de titel met een echte bijnaam of spot-citaat + 1 emoji, geen 'X: van A tot B' of droge stat (Sengun 69).",
-  "Actueel wedstrijdmoment werkt snel maar kort: Bridges-buzzer-beater 1,06K in 3 dagen met 69% bekeken (beste retentie), Trae Young-reeks 1,5K binnen 18 u. Kies bij voorkeur een moment van gisteren én koppel het aan een kleinering ('Benched… Then', 'Zero Respect'). Gobert groeide nog door (1,62K→1,69K): underdog-verhalen hebben een langere staart.",
-  "Groei stopt zodra er niet geüpload wordt: 24–26-11 geen upload, abonnees 6 dagen op 17, 28d-weergaven 25,1K→23,5K. De dagelijkse taak moet ELKE dag iets publiceren; als er om 17:00 geen clips zijn, upload dan de grafische versie i.p.v. overslaan (eigenaar laten bevestigen), en eindig elk script met een serie-CTA voor abonnees.",
-  "Lange hashtag-rij in titels (Gobert, Bridges) geeft geen zichtbaar extra bereik; houd titel ≤60 tekens + 1 emoji + #shorts. Wacht altijd op de YouTube-controle voor publiceren."
+  "'They said… then' / kleinering-hook levert betrouwbaar ±1,1–1,2K in 2–3 dagen (Bridges 'Benched… Then' 1,06K, Durant 'Washed at 38… Then' 1,22K in 2 dagen), maar Durant had slechts 52% bekeken vs 69% bij Bridges: Durant-script liep van het moment naar een hele carrièreopsomming (#2 pick, MVP, Achilles, Olympische goud). Houd het script bij het ene moment + 1 contrastfeit; geen cv-lijst na seconde 20.",
+  "Nieuwsmoment max 48 u oud: Durant (wedstrijd 23-11, upload 27-11) en Bridges (21-11 → 23-11) haalden geen piek zoals Trae Young (zelfde dag, 1,5K in 18 u). Abonnees staan 9 dagen op 17 en 28d-weergaven dalen (25,1K→23,0K) bij 1 upload per 3–4 dagen: elke dag publiceren, desnoods de grafische versie, en eindig met een serie-CTA ('Part 2 tomorrow — follow').",
+  "Lange hashtag-rij in titels geeft geen zichtbaar extra bereik; houd titel ≤60 tekens + 1 emoji + #shorts (Durant-titel 85 tekens wordt afgekapt). Wacht altijd op de YouTube-controle voor publiceren."
  ],
  "snapshots": [
   {
@@ -238,6 +256,39 @@
     "Giannis (30-10)": 1292,
     "Jokic Taco Bell (28-10)": 1348,
     "Hezonja (26-10)": 1543,
+    "Tony Parker (25-10)": 1275
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "subs": 17,
+   "subs_28d": "+13 (overzicht) / +15 (Shorts-tab)",
+   "views_28d": 23000,
+   "stayed_to_watch": 0.649,
+   "shorts_feed_share": 0.927,
+   "search_share": 0.058,
+   "watch_hours_28d": 139.3,
+   "views_48h": 1116,
+   "new_viewers_share": 0.97,
+   "monthly_audience": 12300,
+   "likes_28d": 348,
+   "full_views_28d": 13200,
+   "note": "Sinds 26-11 één upload: Kevin Durant (27-11, 1.223 views in ~2 dagen, 52% bekeken). Geen upload op 28-11 en (stand 10:30 UTC) 29-11; geen pending item of commits van de dagelijkse taak. Abonnees al 9 dagen op 17. Analytics t/m 28-11.",
+   "shorts": {
+    "Kevin Durant washed at 38 (27-11)": 1223,
+    "Mikal Bridges buzzer-beater (23-11)": 1057,
+    "Rudy Gobert Zero Respect (20-11)": 1693,
+    "Anthony Edwards football kid (17-11)": 1531,
+    "Trae Young 511-game streak (16-11)": 1755,
+    "Sengun 43 vs Jazz (15-11)": 69,
+    "Luka MVP? (12-11)": 1578,
+    "OVERRATED Haliburton (9-11)": 1740,
+    "Baby-Faced Assassin Curry (5-11)": 4915,
+    "Hillbilly Kobe Reaves (3-11)": 1906,
+    "Wemby UNTOUCHABLE (1-11)": 5357,
+    "Giannis (30-10)": 1296,
+    "Jokic Taco Bell (28-10)": 1348,
+    "Hezonja (26-10)": 1545,
     "Tony Parker (25-10)": 1275
    }
   }
