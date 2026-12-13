@@ -57,7 +57,7 @@
    "url": "https://youtube.com/shorts/9nkzL9J5h7w",
    "status": "not_found",
    "views_2026-11-17": null,
-   "note": "Niet te vinden in Studio op 17-11 (Shorts-lijst 11 items; video-ID geeft \"Er is iets misgegaan\") – mogelijk verwijderd of nooit gepubliceerd. 20-11: nog steeds niet in Studio (12 Shorts). 23-11: nog steeds niet in Studio (14 Shorts). 26-11: nog steeds niet in Studio (14 Shorts). 29-11: nog steeds niet in Studio (15 Shorts). 04-12: nog steeds niet in Studio (15 Shorts). 08-12: nog steeds niet in Studio (15 Shorts). 10-12: nog steeds niet in Studio (15 Shorts).",
+   "note": "Niet te vinden in Studio op 17-11 (Shorts-lijst 11 items; video-ID geeft \"Er is iets misgegaan\") – mogelijk verwijderd of nooit gepubliceerd. 20-11: nog steeds niet in Studio (12 Shorts). 23-11: nog steeds niet in Studio (14 Shorts). 26-11: nog steeds niet in Studio (14 Shorts). 29-11: nog steeds niet in Studio (15 Shorts). 04-12: nog steeds niet in Studio (15 Shorts). 08-12: nog steeds niet in Studio (15 Shorts). 10-12: nog steeds niet in Studio (15 Shorts). 13-12: nog steeds niet in Studio (15 Shorts).",
    "views_2026-11-20": null,
    "views_2026-11-23": null,
    "views_2026-11-26": null,
@@ -65,7 +65,8 @@
    "views_2026-12-03": null,
    "views_2026-12-04": null,
    "views_2026-12-08": null,
-   "views_2026-12-10": null
+   "views_2026-12-10": null,
+   "views_2026-12-13": null
   },
   {
    "date": "2026-11-16",
@@ -85,7 +86,8 @@
    "views_2026-12-03": 1755,
    "views_2026-12-04": 1755,
    "views_2026-12-08": 1755,
-   "views_2026-12-10": 1755
+   "views_2026-12-10": 1755,
+   "views_2026-12-13": 1755
   },
   {
    "date": "2026-11-17",
@@ -104,7 +106,8 @@
    "views_2026-12-03": 1534,
    "views_2026-12-04": 1534,
    "views_2026-12-08": 1534,
-   "views_2026-12-10": 1534
+   "views_2026-12-10": 1534,
+   "views_2026-12-13": 1536
   },
   {
    "date": "2026-11-20",
@@ -121,7 +124,8 @@
    "views_2026-12-03": 1694,
    "views_2026-12-04": 1694,
    "views_2026-12-08": 1697,
-   "views_2026-12-10": 1697
+   "views_2026-12-10": 1697,
+   "views_2026-12-13": 1697
   },
   {
    "date": "2026-11-23",
@@ -140,7 +144,8 @@
    "views_2026-12-03": 1057,
    "views_2026-12-04": 1057,
    "views_2026-12-08": 1057,
-   "views_2026-12-10": 1057
+   "views_2026-12-10": 1057,
+   "views_2026-12-13": 1057
   },
   {
    "date": "2026-11-27",
@@ -158,13 +163,14 @@
    "avg_pct_viewed_first_6d": 0.53,
    "views_2026-12-04": 1287,
    "views_2026-12-08": 1287,
-   "views_2026-12-10": 1287
+   "views_2026-12-10": 1287,
+   "views_2026-12-13": 1288
   }
  ],
  "learnings": [
-  "Prioriteit 1 = vandaag weer uploaden, desnoods grafisch zonder clips. 13 dagen zonder upload: 28d-weergaven 23,0K→9,2K, 12 views/48 u, abonnees 20 dagen op 17. Een Short haalt ~95% van zijn views in 48–72 u; zonder nieuwe Shorts staat het kanaal stil. De 17:00-regel 'nooit zonder clips' blokkeert alles – upload dan de grafische versie.",
-  "Titel = bijnaam/spot-citaat + 1 emoji, ≤60 tekens + #shorts. Alleen bijnaam-hooks lopen nog door: Curry 'Baby-Faced Assassin' en Reaves 'Hillbilly Kobe' kregen ook deze week nieuwe views (+5/+6), alle andere stonden stil. 'Zero Respect'/'Washed'-hooks blijven rond 1,2–1,7K, droge stat (Sengun 43) 69. Lange hashtag-rijen in de titel leveren niets op.",
-  "Eén moment + één contrastfeit, nieuws max 48 u oud: Bridges/Edwards 69% bekeken vs Durant (cv-opsomming, 4 dagen oud) 53%. Zoekverkeer houdt stand (8,1%) terwijl feed opdroogt: spelernaam vooraan in titel en beschrijving."
+  "Prioriteit 1 = vandaag weer uploaden, desnoods grafisch zonder clips. 16 dagen zonder upload: 28d-weergaven 23,0K→7,5K, maandelijks publiek 14K→4K, 13 views/48 u, abonnees 23 dagen op 17. Een Short haalt ~95% van zijn views in 48–72 u; de 17:00-regel 'nooit zonder clips' blokkeert alles – upload dan de grafische versie.",
+  "Titel = spelernaam + bijnaam/spot-hook + 1 emoji, ≤60 tekens + #shorts. Alleen bijnaam/verhaal-Shorts lopen nog door: Hezonja 'Blocked LeBron… Then Cut' (+6, nu live bekeken), Curry 'Baby-Faced Assassin' (+3), Giannis/Jokic (+2/+3); recente nieuws-Shorts (Durant, Bridges, Trae) staan stil. Droge stat (Sengun 43) blijft op 70. Lange hashtag-rijen in de titel leveren niets op.",
+  "Zoekverkeer groeit (6%→9,2%) terwijl feed opdroogt: zet de volledige spelernaam vooraan in titel én eerste zin van de beschrijving. Eén moment + één contrastfeit, nieuws max 48 u oud (Bridges/Edwards 69% bekeken vs Durant, 4 dagen oud, 53%)."
  ],
  "snapshots": [
   {
@@ -445,6 +451,39 @@
     "Giannis (30-10)": 1301,
     "Jokic Taco Bell (28-10)": 1351,
     "Hezonja (26-10)": 1553,
+    "Tony Parker (25-10)": 1276
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "subs": 17,
+   "subs_28d": "+4 (overzicht/Shorts-tab)",
+   "views_28d": 7500,
+   "stayed_to_watch": 0.624,
+   "shorts_feed_share": 0.893,
+   "search_share": 0.092,
+   "watch_hours_28d": 43.3,
+   "views_48h": 13,
+   "new_viewers_share": 0.99,
+   "monthly_audience": 4000,
+   "likes_28d": 91,
+   "full_views_28d": 4200,
+   "note": "Nul uploads sinds Kevin Durant (27-11) – 16 dagen stil; geen pending item, geen nieuwe shorts/-map, geen commits van de dagelijkse taak (alleen 3-daagse snapshots). 28d-weergaven 9,2K→7,5K, maandelijks publiek 4,9K→4,0K, 13 weergaven in 48 u. Abonnees al 23 dagen op 17. Zoekaandeel stijgt verder (8,1%→9,2%). Hezonja (6) en Curry (3) zijn de Shorts die nu nog live bekeken worden. Analytics t/m 12-12.",
+   "shorts": {
+    "Kevin Durant washed at 38 (27-11)": 1288,
+    "Mikal Bridges buzzer-beater (23-11)": 1057,
+    "Rudy Gobert Zero Respect (20-11)": 1697,
+    "Anthony Edwards football kid (17-11)": 1536,
+    "Trae Young 511-game streak (16-11)": 1755,
+    "Sengun 43 vs Jazz (15-11)": 70,
+    "Luka MVP? (12-11)": 1578,
+    "OVERRATED Haliburton (9-11)": 1741,
+    "Baby-Faced Assassin Curry (5-11)": 4932,
+    "Hillbilly Kobe Reaves (3-11)": 1917,
+    "Wemby UNTOUCHABLE (1-11)": 5357,
+    "Giannis (30-10)": 1304,
+    "Jokic Taco Bell (28-10)": 1353,
+    "Hezonja (26-10)": 1559,
     "Tony Parker (25-10)": 1276
    }
   }
